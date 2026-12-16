@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 
@@ -11,9 +12,9 @@
   --color-card-hover: rgba(0, 0, 0, 0.04);
   --color-accent: #2563eb;
 
-  --font-sans: var(--font-sans-base), var(--font-sans-kr), system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-sans-base), "Noto Sans KR", system-ui, -apple-system, sans-serif;
   --font-mono: var(--font-mono-base), 'IBM Plex Mono', ui-monospace, monospace;
-  --font-serif: var(--font-serif-en), var(--font-serif-kr), "Crimson Text", "Noto Serif KR", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-serif: var(--font-serif-en), "Noto Serif KR", "Crimson Text", Georgia, Cambria, "Times New Roman", Times, serif;
 }
 
 /* ── Base ── */

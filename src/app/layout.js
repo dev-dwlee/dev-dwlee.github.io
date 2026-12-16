@@ -2,8 +2,6 @@ import {
   Inter,
   IBM_Plex_Mono,
   Lora,
-  Noto_Serif_KR,
-  Noto_Sans_KR,
 } from 'next/font/google'
 import SiteHeader from '@/components/SiteHeader'
 import SiteFooter from '@/components/SiteFooter'
@@ -32,20 +30,6 @@ const lora = Lora({
   display: 'swap',
 })
 
-const notoSerifKr = Noto_Serif_KR({
-  weight: ['400', '500', '600', '700'],
-  subsets: ['latin'],
-  variable: '--font-serif-kr',
-  display: 'swap',
-})
-
-const notoSansKr = Noto_Sans_KR({
-  weight: ['400', '500', '600', '700'],
-  subsets: ['latin'],
-  variable: '--font-sans-kr',
-  display: 'swap',
-})
-
 export const metadata = {
   metadataBase: new URL(SITE.url),
   title: {
@@ -70,7 +54,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${ibmPlexMono.variable} ${lora.variable} ${notoSerifKr.variable} ${notoSansKr.variable} h-full antialiased`}
+      className={`${inter.variable} ${ibmPlexMono.variable} ${lora.variable} h-full antialiased`}
     >
       <body className="min-h-full bg-white text-zinc-900 font-sans">
         <SiteHeader />
