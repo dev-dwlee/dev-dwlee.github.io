@@ -1,4 +1,6 @@
-﻿import { useEffect, useRef } from 'react'
+﻿'use client'
+
+import { useEffect, useRef } from 'react'
 
 // ── Particle Node ──────────────────────────────────────────────
 class Node {

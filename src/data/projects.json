@@ -1,0 +1,22 @@
+[
+  {
+    "title": "QEDesk",
+    "summary": "Local Lean 4, LaTeX, OpenCode, and OpenRouter proof workstation for undergraduate mathematics.",
+    "status": "Active",
+    "domain": "Python · Lean 4 · LaTeX",
+    "year": 2026,
+    "source": "https://github.com/dev-dwlee/QEDesk",
+    "demo": "",
+    "writeup": ""
+  },
+  {
+    "title": "dev-dwlee.github.io",
+    "summary": "Unified Next.js 16 App Router static academic portfolio, Math MDX/KaTeX notebook archive, Research notes, and bilingual Markdown blog.",
+    "status": "Active",
+    "domain": "Next.js 16 · MDX · KaTeX · Tailwind 4",
+    "year": 2026,
+    "source": "https://github.com/dev-dwlee/dev-dwlee.github.io",
+    "demo": "https://dev-dwlee.github.io/",
+    "writeup": ""
+  }
+]

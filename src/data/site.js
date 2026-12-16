@@ -1,15 +1,19 @@
 export const URLS = {
   portfolio: '/',
+  about: '/about/',
   research: '/research/',
   math: '/math/',
   projects: '/projects/',
-};
+  blog: '/blog/',
+  logs: '/logs/',
+}
 
 export const SITE = {
   name: 'Dongwoo Lee',
+  url: 'https://dev-dwlee.github.io',
   title: 'Dongwoo Lee - Portfolio & Academic Archive',
   description:
-    'Dongwoo Lee is an undergraduate student interested in digital healthcare, mathematics, and quantum computing.',
+    'Dongwoo Lee is an undergraduate researcher focusing on digital healthcare, mathematical biology, formal mathematics, and quantum computing.',
   email: 'hepsdata@gmail.com',
   location: 'Dongtan, South Korea',
   github: 'https://github.com/dev-dwlee',
@@ -17,15 +21,45 @@ export const SITE = {
 }
 
 export const NAV_ITEMS = [
-  { label: 'Home', href: '/', key: 'portfolio' },
-  { label: 'About', href: '/about', key: 'about' },
-  { label: 'Research', href: URLS.research, key: 'research', external: true },
-  { label: 'Math', href: URLS.math, key: 'math', external: true },
-  { label: 'Software', href: URLS.projects, key: 'projects', external: true },
-  { label: 'Notes', href: '/logs', key: 'logs' },
+  { label: 'Home', href: URLS.portfolio, key: 'portfolio' },
+  { label: 'About', href: URLS.about, key: 'about' },
+  { label: 'Research', href: URLS.research, key: 'research' },
+  { label: 'Math', href: URLS.math, key: 'math' },
+  { label: 'Software', href: URLS.projects, key: 'projects' },
+  { label: 'Blog', href: URLS.blog, key: 'blog' },
+  { label: 'Notes', href: URLS.logs, key: 'logs' },
 ]
 
-
+export const ARCHIVE_CARDS = [
+  {
+    title: 'Research Archive',
+    eyebrow: 'Literature & Theory',
+    href: URLS.research,
+    description:
+      'Paper reviews, mathematical formulations, and methodological notes across digital healthcare, information geometry, and quantum algorithms.',
+  },
+  {
+    title: 'Math Archive',
+    eyebrow: 'Notes & Proofs',
+    href: URLS.math,
+    description:
+      'Subject notebooks across foundations, analysis, topology, algebra, and geometry, along with Enjoying Math curriculum notes.',
+  },
+  {
+    title: 'Software',
+    eyebrow: 'Tools & Systems',
+    href: URLS.projects,
+    description:
+      'Open-source research software, Lean 4 / LaTeX workflows, and computational tools.',
+  },
+  {
+    title: 'Bilingual Blog',
+    eyebrow: 'Korean & English',
+    href: URLS.blog,
+    description:
+      'Essays and technical walkthroughs in Korean and English bridging mathematics, scientific computing, and Linux workflows.',
+  },
+]
 
 export const SOCIALS = [
   {

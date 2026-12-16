@@ -1,3 +1,5 @@
+'use client'
+
 import { useEffect, useRef, useState } from 'react';
 
 export default function MathCanvas({ fn, color = '#2563eb', rangeX = [-10, 10], rangeY = [-3, 3], caption = '' }) {
